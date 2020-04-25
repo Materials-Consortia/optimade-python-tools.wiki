@@ -5,5 +5,5 @@ The process for creating a release is the following:
 3. Commit the changes from steps 1 and 2 and push the branch to GitHub.
 4. Create a PR that contains only the version bumping commit and make an effort to summarize all changes since the last version, broken down by new features, updates and bug fixes (for a complete example, see [#251](https://github.com/Materials-Consortia/optimade-python-tools/pull/251).
 5. Once the PR has been reviewed, it can be rebased/squashed onto `master`.
-6. Create a git tag on the new head of `master` (i.e. after the PR has been merged) that contains the raw PR description as the tag message.
-7. Create a GitHub release based on this tag; this should then automatically deploy to PyPI.
+6. Create a git tag on the new head of `master` (i.e. after the PR has been merged) with the new version number as the tag name, with the raw PR description as the tag message.
+7. Create a GitHub release based on this tag; the description can be left blank, as GitHub will use the tag message. This will then trigger an automatic deployment to PyPI.
